@@ -1,0 +1,33 @@
+AutoParkKit Binary License
+
+Copyright (c) 2026 Semen Vasiutin (Pauza). All rights reserved.
+
+AutoParkKit is proprietary software distributed in binary form only.
+
+1. Evaluation. You may download AutoParkKit and use it in development and
+   internal testing builds of your app with a trial licence key issued by
+   Pauza for your app's Bundle ID, for the term of that key.
+
+2. Production use. Distributing an app that contains AutoParkKit, including
+   through the App Store or TestFlight to external testers, requires a
+   production licence key and a written licence agreement with Pauza.
+
+3. Restrictions. Except as allowed by applicable law, you may not
+   redistribute AutoParkKit on its own, sell or sublicense it, modify it,
+   reverse engineer, decompile or disassemble it, or remove or circumvent its
+   licence checks.
+
+4. Ownership. Pauza keeps all rights, title and interest in AutoParkKit. No
+   rights are granted except those stated here or in a signed agreement.
+
+5. No warranty. AutoParkKit is provided "as is", without warranty of any kind.
+   To the extent permitted by law, Pauza is not liable for any damages arising
+   from its use, including missed or incorrect parking detections.
+
+6. Termination. These rights end automatically if you break these terms or
+   when your licence key expires without renewal.
+
+If a signed licence agreement with Pauza exists, it takes precedence over
+these terms.
+
+Contact: sdk@pauza-parking.com
