@@ -20,7 +20,7 @@ choose "Up to Next Major Version" and add the `AutoParkKit` library to your app 
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/pauza-parking/AutoParkKit", from: "1.1.0")
+    .package(url: "https://github.com/pauza-parking/AutoParkKit", from: "1.1.1")
 ]
 ```
 
