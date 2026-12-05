@@ -10,8 +10,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AutoParkKit",
-            url: "https://github.com/pauza-parking/AutoParkKit/releases/download/1.1.1/AutoParkKit.xcframework.zip",
-            checksum: "36108816164c6992933d0ea4357d97654afcdcba78c3224b666cc5359cd2b96f"
+            url: "https://github.com/pauza-parking/AutoParkKit/releases/download/1.1.2/AutoParkKit.xcframework.zip",
+            checksum: "f8a31af3c18aba2d812fccc2ba8799d4a2a0d487b799ab15d801b99f70cae45e"
         )
     ]
 )

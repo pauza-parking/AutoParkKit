@@ -4,8 +4,8 @@ Automatic parking detection for iOS apps. AutoParkKit tells your app when a driv
 
 This repository distributes the binary `AutoParkKit.xcframework` through Swift Package Manager. Source code is not published.
 
-- Documentation: https://pauza-parking.com/en/sdk/docs/ (Polish: https://pauza-parking.com/sdk/docs/)
-- About the SDK: https://pauza-parking.com/en/sdk/
+- Documentation: https://pauza-parking.com/sdk/docs/ (Polish: https://pauza-parking.com/pl/sdk/docs/)
+- About the SDK: https://pauza-parking.com/sdk/
 - 30-day trial and licences: sdk@pauza-parking.com (send your app's Bundle ID)
 
 ## Installation
@@ -20,7 +20,7 @@ choose "Up to Next Major Version" and add the `AutoParkKit` library to your app 
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/pauza-parking/AutoParkKit", from: "1.1.1")
+    .package(url: "https://github.com/pauza-parking/AutoParkKit", from: "1.1.2")
 ]
 ```
 
